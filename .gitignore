@@ -1,0 +1,6 @@
+.env
+bot/post_log.jsonl
+bot/daily_runner.log
+__pycache__/
+*.pyc
+.python-version

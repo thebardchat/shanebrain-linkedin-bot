@@ -1,0 +1,11 @@
+[Unit]
+Description=ShaneBrain LinkedIn Bot — fires daily at 7am
+Requires=shanebrain-linkedin-bot.service
+
+[Timer]
+OnCalendar=*-*-* 07:00:00
+Persistent=true
+Unit=shanebrain-linkedin-bot.service
+
+[Install]
+WantedBy=timers.target
